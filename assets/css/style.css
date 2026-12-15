@@ -307,3 +307,15 @@ h2{font-size:clamp(36px,5vw,56px)}
 .sv-nums p{font-size:15px;opacity:.85;margin-top:10px;max-width:300px}
 @media (max-width:1024px){.sv-pillars{grid-template-columns:1fr 1fr}}
 @media (max-width:760px){.sv-pillars,.sv-engines-wrap,.sv-include .grid2,.sv-nums{grid-template-columns:1fr}}
+
+/* Legal pages + form privacy note */
+.legal-top h1{font-size:clamp(36px,5vw,64px)}
+.legal{background:var(--cream);padding-bottom:110px}
+.legal-text{max-width:760px;font-size:16px;line-height:1.7}
+.legal-text h2{font-size:26px;line-height:1.2;margin:44px 0 14px}
+.legal-text p+p,.legal-text ul+p{margin-top:14px}
+.legal-text ul{margin:14px 0;padding-left:22px}
+.legal-text li{margin-bottom:8px}
+.legal-text strong{font-weight:500}
+.legal-text a,.form-note a{color:var(--blue);text-decoration:underline}
+.form-note{margin-top:14px;font-size:13px;color:var(--muted);text-align:center}
