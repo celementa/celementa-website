@@ -87,4 +87,5 @@ URLs stay the same as on Framer (`/works`, `/contact`, `/works/zentro` …), so 
 - **Text:** open the `.html` file on GitHub → pencil icon → edit → **Commit changes**. Live in ~1 minute.
 - **Colors:** top of `assets/css/style.css` (`--blue`, `--orange`, `--cream` …).
 - **Stats numbers:** in `index.html`, search for `data-count` (e.g. `data-count="135"`); change both the attribute and the text next to it.
-- **Social links:** in the footer of each page they still point to the generic Behance / Instagram / X homepages (same as the Framer site) — replace with your real profile URLs.
+- **Social links:** LinkedIn and Instagram, in the footer of each page and in `sameAs` in the `index.html` schema. Change both together.
+- **Legal pages:** `privacy-policy/index.html` and `terms-of-service/index.html`. Update the privacy policy before adding analytics, cookies or a new form service.
